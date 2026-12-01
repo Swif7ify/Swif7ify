@@ -67,19 +67,19 @@ My primary areas are **Python** and **full-stack development**, but I also enjoy
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=py,cs,cpp,java,ts,js,dart&theme=dark" alt="Programming Languages" />
+<img src="https://skillicons.dev/icons?i=py,rust,ts,js&theme=dark" alt="Programming Languages" />
 
 ### Frontend & UI
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,tailwind,vite,flutter,figma&theme=dark" alt="Frontend Technologies" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,tailwind,vite,flutter&theme=dark" alt="Frontend Technologies" />
 
 ### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,flask,mongodb,mysql,postgres,supabase,firebase&theme=dark" alt="Backend Technologies" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,postgres,supabase&theme=dark" alt="Backend Technologies" />
 
 ### Tools, Cloud & Engineering
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,azure,electron,unity,blender,arduino&theme=dark" alt="Development Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,electron,unity,blender,arduino&theme=dark" alt="Development Tools" />
 
 <br/>
 
